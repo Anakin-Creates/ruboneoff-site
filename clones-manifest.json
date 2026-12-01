@@ -1,51 +1,99 @@
 {
-  "latestVersionCode": 86,
+  "latestVersionCode": 93,
   "latestVersionName": "0.3.7",
   "latestPcVersionName": "0.3.7",
-  "latestBuildNumber": 41,
+  "latestBuildNumber": 47,
   "required": false,
   "minVersionCode": 0,
   "minVersionName": "0.0.0",
   "apkUrl": "https://ruboneoff.xyz/Clones.apk",
-  "apkSha256": "e6fb368886c49aa99d9088c80647c4a52e74345bfda586d8bec27d997edb32f1",
-  "apkSize": 15152126,
+  "apkSha256": "ce8726b1ca886e0ccac94222de83fec64c2d6ff79eeb28fe377aba2f6d6f86f2",
+  "apkSize": 10820675,
   "apkFileName": "Clones.apk",
   "exeUrl": "https://ruboneoff.xyz/Clones-PC.exe",
-  "exeSha256": "74152ddc6b9b63662c0cba03769d514a7a1edd6ce3bff67efd98b2d23c5ae62d",
-  "exeSize": 98829786,
+  "exeSha256": "02b35b61e9de833ce7659cc9881dfb7b564abd142c1575b9bce02f225045f07d",
+  "exeSize": 98833107,
   "exeFileName": "Clones-PC.exe",
   "platforms": {
     "phone": {
       "name": "Clones",
       "fileName": "Clones.apk",
       "versionName": "0.3.7",
-      "versionCode": 86,
+      "versionCode": 93,
       "url": "https://ruboneoff.xyz/Clones.apk",
-      "sha256": "e6fb368886c49aa99d9088c80647c4a52e74345bfda586d8bec27d997edb32f1",
-      "size": 15152126
+      "sha256": "ce8726b1ca886e0ccac94222de83fec64c2d6ff79eeb28fe377aba2f6d6f86f2",
+      "size": 10820675
     },
     "tv": {
       "name": "Clones",
       "fileName": "Clones.apk",
       "versionName": "0.3.7",
-      "versionCode": 86,
+      "versionCode": 93,
       "url": "https://ruboneoff.xyz/Clones.apk",
-      "sha256": "e6fb368886c49aa99d9088c80647c4a52e74345bfda586d8bec27d997edb32f1",
-      "size": 15152126
+      "sha256": "ce8726b1ca886e0ccac94222de83fec64c2d6ff79eeb28fe377aba2f6d6f86f2",
+      "size": 10820675
     },
     "pc": {
       "name": "Clones",
       "fileName": "Clones-PC.exe",
       "versionName": "0.3.7",
-      "buildNumber": 41,
+      "buildNumber": 47,
       "url": "https://ruboneoff.xyz/Clones-PC.exe",
-      "sha256": "74152ddc6b9b63662c0cba03769d514a7a1edd6ce3bff67efd98b2d23c5ae62d",
-      "size": 98829786
+      "sha256": "02b35b61e9de833ce7659cc9881dfb7b564abd142c1575b9bce02f225045f07d",
+      "size": 98833107
     }
   },
   "notes": [
     {
-      "versionCode": 86,
+      "versionCode": 93,
+      "versionName": "0.3.7",
+      "pcVersionName": "0.3.7",
+      "date": "2026-11-30",
+      "title": "Patch Notes",
+      "sections": [
+        {
+          "heading": "",
+          "notes": [
+            "We apologize for the recent service disruption. Services have been restored, but we're still rebuilding, so you may notice some issues while we finish migrating. Thank you for your patience and understanding.",
+            "Fixed an issue where the app could crash after several days of non-use",
+            "Stability improvements"
+          ]
+        },
+        {
+          "heading": "What's New:",
+          "notes": [
+            "Sports Scores tab with live updates. Select a score to jump straight to that game or event."
+          ]
+        }
+      ]
+    },
+    {
+      "versionCode": [
+        47
+      ],
+      "versionName": "0.3.7",
+      "pcVersionName": "0.3.7",
+      "date": "2026-11-30",
+      "title": "Patch Notes",
+      "sections": [
+        {
+          "heading": "",
+          "notes": [
+            "We apologize for the recent service disruption. Services have been restored, but we're still rebuilding, so you may notice some issues while we finish migrating. Thank you for your patience and understanding.",
+            "Fixed an issue where the app could crash after several days of non-use",
+            "Stability improvements"
+          ]
+        },
+        {
+          "heading": "What's New:",
+          "notes": [
+            "Sports Scores tab with live updates. Select a score to jump straight to that game or event."
+          ]
+        }
+      ]
+    },
+    {
+      "versionCode": "86d",
       "versionName": "0.3.7",
       "pcVersionName": "0.3.7",
       "date": "2026-11-29",
@@ -130,7 +178,7 @@
           "heading": "",
           "notes": [
             "Stability",
-            "Volume Boost in Settings (100\u2013200%)"
+            "Volume Boost in Settings (100–200%)"
           ]
         },
         {
@@ -152,7 +200,7 @@
           "heading": "",
           "notes": [
             "Stability",
-            "Volume Boost in Settings (100\u2013200%)"
+            "Volume Boost in Settings (100–200%)"
           ]
         },
         {
@@ -174,7 +222,7 @@
           "heading": "",
           "notes": [
             "Stability",
-            "Volume Boost in Settings (100\u2013200%)"
+            "Volume Boost in Settings (100–200%)"
           ]
         },
         {
