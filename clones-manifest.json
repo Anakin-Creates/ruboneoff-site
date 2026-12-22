@@ -1,5 +1,5 @@
 {
-  "latestVersionCode": 93,
+  "latestVersionCode": 101,
   "latestVersionName": "0.3.7",
   "latestPcVersionName": "0.3.7",
   "latestBuildNumber": 47,
@@ -7,8 +7,8 @@
   "minVersionCode": 0,
   "minVersionName": "0.0.0",
   "apkUrl": "https://ruboneoff.xyz/Clones.apk",
-  "apkSha256": "ce8726b1ca886e0ccac94222de83fec64c2d6ff79eeb28fe377aba2f6d6f86f2",
-  "apkSize": 10820675,
+  "apkSha256": "d7b0800fc1fcdaf79ae8dddd994683b860c89339acf99723066afd76471bc49b",
+  "apkSize": 10935695,
   "apkFileName": "Clones.apk",
   "exeUrl": "https://ruboneoff.xyz/Clones-PC.exe",
   "exeSha256": "02b35b61e9de833ce7659cc9881dfb7b564abd142c1575b9bce02f225045f07d",
@@ -19,19 +19,19 @@
       "name": "Clones",
       "fileName": "Clones.apk",
       "versionName": "0.3.7",
-      "versionCode": 93,
+      "versionCode": 101,
       "url": "https://ruboneoff.xyz/Clones.apk",
-      "sha256": "ce8726b1ca886e0ccac94222de83fec64c2d6ff79eeb28fe377aba2f6d6f86f2",
-      "size": 10820675
+      "sha256": "d7b0800fc1fcdaf79ae8dddd994683b860c89339acf99723066afd76471bc49b",
+      "size": 10935695
     },
     "tv": {
       "name": "Clones",
       "fileName": "Clones.apk",
       "versionName": "0.3.7",
-      "versionCode": 93,
+      "versionCode": 101,
       "url": "https://ruboneoff.xyz/Clones.apk",
-      "sha256": "ce8726b1ca886e0ccac94222de83fec64c2d6ff79eeb28fe377aba2f6d6f86f2",
-      "size": 10820675
+      "sha256": "d7b0800fc1fcdaf79ae8dddd994683b860c89339acf99723066afd76471bc49b",
+      "size": 10935695
     },
     "pc": {
       "name": "Clones",
@@ -44,6 +44,31 @@
     }
   },
   "notes": [
+    {
+      "versionCode": 101,
+      "versionName": "0.3.7",
+      "pcVersionName": "0.3.7",
+      "date": "2026-12-22",
+      "title": "Patch Notes",
+      "sections": [
+        {
+          "heading": "",
+          "notes": [
+            "Stability improvements"
+          ]
+        },
+        {
+          "heading": "What's New:",
+          "notes": [
+            "New Home screen with Live TV, Movies, and Shows tiles, for users with movie and show (On Demand) services",
+            "Power button stops all streams and asks before exiting Clones",
+            "Sign in on your TV with your phone by scanning the QR code on the TV sign-in screen",
+            "Sign-in fields open the keyboard only when you select them",
+            "Small version number on the sign-in screen"
+          ]
+        }
+      ]
+    },
     {
       "versionCode": 93,
       "versionName": "0.3.7",
